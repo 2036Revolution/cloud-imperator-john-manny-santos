@@ -34,3 +34,11 @@ CREATE TABLE IF NOT EXISTS export_guard (
   blocked_until_ms INTEGER NOT NULL DEFAULT 0,
   cooldown_until_ms INTEGER NOT NULL DEFAULT 0
 );
+
+CREATE TABLE IF NOT EXISTS app_settings (
+  key TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+);
+
+INSERT OR IGNORE INTO app_settings (key, value)
+VALUES ('require_group_membership', '1');
