@@ -253,6 +253,7 @@ export default {
       });
     }
     if (request.method === "POST" && url.pathname === "/api/builds") return saveBuild(request, env);
+    if (request.method === "POST" && url.pathname === "/bt/export") return saveBuild(request, env);
     const match = url.pathname.match(/^\/api\/builds\/([^/]+)$/);
     if (request.method === "GET" && match) return getBuild(match[1].toUpperCase(), request, env);
     return json({ error: "Route not found." }, 404);
