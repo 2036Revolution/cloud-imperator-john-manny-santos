@@ -1,9 +1,3 @@
-> ⚠️ **VIBE-CODED PROJECT — NOT RECOMMENDED FOR USE**
->
-> This repository was created with AI-assisted/vibe coding. Its code may contain bugs, security vulnerabilities, incomplete implementations, or untested functionality. It has not necessarily undergone independent security or quality review. Use at your own risk. **Not recommended for production or critical projects.**
-
----
-
 # Independent F3X Import / Export
 
 > **Development disclosure:** This project was developed with substantial assistance from AI tools using an AI-assisted approach often called “vibe-coding.” The project direction, requirements, and decisions are human-directed. AI assistance is not a security audit, and the project should not be assumed bug-free or production-hardened.
